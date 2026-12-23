@@ -8,9 +8,7 @@ function Aspirantes() {
       <h2>Aspirantes</h2>
       <article className="person-boxes">
         {
-          (aspirantes.length > 0) ?
-            <Card listado={aspirantes} /> :
-            <div>Hubo un error</div>
+          (aspirantes.length > 0) ? <Card listado={aspirantes} /> : <div>Hubo un error</div>
         }
       </article>
     </section>

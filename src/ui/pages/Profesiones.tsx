@@ -20,7 +20,6 @@ function Profesiones({listado}: Props) {
           Listado de Profesiones
         </h4>
         {
-          
           listado.map((x)=>(
             <button
               type="button"
